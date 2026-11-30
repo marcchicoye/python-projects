@@ -25,7 +25,6 @@ cd 01-beginner/number_guessing_game
 python3 -m unittest -v
 ```
 
-## What I learn
-
-
-- 
+## What I learned
+* There is a difference with str and string
+* Always try to make your code concise

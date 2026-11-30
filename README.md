@@ -6,9 +6,9 @@ Project ideas come from [GeeksforGeeks' list of Python projects](https://www.gee
 
 ## Projects
 
-| # | Project | Level | Status | What I learned |
-|---|---|---|---|---|
-| 1 | [Number Guessing Game](01-beginner/number_guessing_game) | Beginner | 🚧 | |
+| # | Project | Level | Status  | What I learned |
+|---|---|---|:-------:|----------------|
+| 1 | [Number Guessing Game](01-beginner/number_guessing_game) | Beginner |    ✅    | str, string    |
 
 Status: ✅ done · 🚧 in progress · ⏳ to do
 
