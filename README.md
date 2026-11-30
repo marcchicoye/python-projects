@@ -28,7 +28,7 @@ Each project has its own folder with a `README.md`, a `main.py` and at least one
 ```bash
 cd 01-beginner/<project>
 python3 main.py
-python3 -m pytest
+python3 -m unittest -v
 ```
 
 ## Start a new project

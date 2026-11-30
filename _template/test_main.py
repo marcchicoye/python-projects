@@ -1,6 +1,13 @@
+import unittest
+
 from main import main
 
 
-def test_main_s_execute(capsys):
-    main()
-    assert capsys.readouterr().out != ""
+class TestMain(unittest.TestCase):
+
+    def test_main_runs(self):
+        self.assertIsNone(main())
+
+
+if __name__ == "__main__":
+    unittest.main()

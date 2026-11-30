@@ -6,7 +6,7 @@ One sentence: what the program does.
 
 ```bash
 python3 main.py
-python3 -m pytest
+python3 -m unittest -v
 ```
 
 ## What I learned
