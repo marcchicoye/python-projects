@@ -13,7 +13,7 @@ def main() -> None:
 
     while attempt > 0:
 
-        user_guessed_number = get_number_from_user()
+        user_guessed_number = get_number_from_user(low, high)
         result = analyse_number(user_guessed_number, computer_chosen_number)
         print(result)
 
@@ -25,13 +25,17 @@ def main() -> None:
     if attempt == 0:
         print("Better change next time")
 
-def get_number_from_user() -> int:
-    is_number = False
+def get_number_from_user(low, high) -> int:
+    is_correct_number = False
     input_number = 0
-    while not is_number:
+    while not is_correct_number:
         try:
             input_number = int(input("guess the number: "))
-            is_number = True
+            if not (low <= input_number and input_number <= high):
+                print(f"Choose a number between {low} and {high}")
+                is_correct_number = False
+            else:
+                is_correct_number = True
         except ValueError:
             print("Please choose a number!")
     return input_number
