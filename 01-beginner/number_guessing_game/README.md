@@ -18,13 +18,14 @@ If the user does not guess the number within 7 valid attempts, the game ends and
 
 
 
-## Lancer
+## Run
 
 ```bash
-python3 main.py
-python3 -m pytest
+cd 01-beginner/number_guessing_game
+python3 -m unittest -v
 ```
 
-## Ce que j'ai appris
+## What I learn
+
 
 - 

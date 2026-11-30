@@ -25,7 +25,7 @@ def main() -> None:
 
     if attempt == 0:
         print("Better luck next time")
-        print("The computer chose", computer_chosen_number)
+        print(f"The computer chose {computer_chosen_number}")
 
 def get_number_from_user(low, high) -> int:
     while True:
