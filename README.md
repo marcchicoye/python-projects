@@ -8,17 +8,17 @@ Project ideas come from [GeeksforGeeks' list of Python projects](https://www.gee
 
 | # | Project | Level | Status | What I learned |
 |---|---|---|---|---|
-| 1 | [Number Guessing Game](01-debutant/number_guessing_game) | Beginner | 🚧 | |
+| 1 | [Number Guessing Game](01-beginner/number_guessing_game) | Beginner | 🚧 | |
 
 Status: ✅ done · 🚧 in progress · ⏳ to do
 
 ## Layout
 
 ```
-01-debutant/       beginner projects
-02-intermediaire/  intermediate projects
-03-avance/         advanced projects
-_modele/           template to copy for each new project
+01-beginner/       beginner projects
+02-intermediate/  intermediate projects
+03-advanced/         advanced projects
+_template/           template to copy for each new project
 ```
 
 Each project has its own folder with a `README.md`, a `main.py` and at least one test.
@@ -26,7 +26,7 @@ Each project has its own folder with a `README.md`, a `main.py` and at least one
 ## Run a project
 
 ```bash
-cd 01-debutant/<project>
+cd 01-beginner/<project>
 python3 main.py
 python3 -m pytest
 ```
@@ -34,5 +34,5 @@ python3 -m pytest
 ## Start a new project
 
 ```bash
-cp -r _modele 01-debutant/<project-name>
+cp -r _template 01-beginner/<project-name>
 ```
