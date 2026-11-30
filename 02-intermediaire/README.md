@@ -1,3 +1,3 @@
-# 02-intermediaire
+# Intermediate
 
-Les projets de ce niveau vont ici, un dossier par projet.
+Intermediate projects, one folder per project.

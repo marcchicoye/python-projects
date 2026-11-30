@@ -1,14 +1,14 @@
-# Nom du projet
+# Project name
 
-Une phrase : ce que fait le programme.
+One sentence: what the program does.
 
-## Lancer
+## Run
 
 ```bash
 python3 main.py
 python3 -m pytest
 ```
 
-## Ce que j'ai appris
+## What I learned
 
 - 

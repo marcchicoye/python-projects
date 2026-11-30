@@ -1,38 +1,38 @@
-# 🐍 Projets Python
+# 🐍 Python Projects
 
-J'apprends Python en construisant de petits projets, du niveau débutant à avancé, inspirés de la liste de [GeeksforGeeks](https://www.geeksforgeeks.org/python/python-projects-beginner-to-advanced/). Le code est le mien, écrit à partir de l'énoncé seulement.
+Small Python projects, from beginner to advanced, that I build to learn the language. All the code is my own, written from the project description only.
 
-*Small Python projects, beginner to advanced, written from scratch as I learn.*
+Project ideas come from [GeeksforGeeks' list of Python projects](https://www.geeksforgeeks.org/python/python-projects-beginner-to-advanced/).
 
-## Projets
+## Projects
 
-| # | Projet | Niveau | Statut | Ce que j'ai appris |
+| # | Project | Level | Status | What I learned |
 |---|---|---|---|---|
-| — | *(premier projet à venir)* | Débutant | ⏳ | |
+| 1 | [Number Guessing Game](01-debutant/number_guessing_game) | Beginner | 🚧 | |
 
-Statut : ✅ terminé · 🚧 en cours · ⏳ à faire
+Status: ✅ done · 🚧 in progress · ⏳ to do
 
-## Organisation
+## Layout
 
 ```
-01-debutant/       projets débutants
-02-intermediaire/  projets intermédiaires
-03-avance/         projets avancés
-_modele/           modèle à copier pour chaque nouveau projet
+01-debutant/       beginner projects
+02-intermediaire/  intermediate projects
+03-avance/         advanced projects
+_modele/           template to copy for each new project
 ```
 
-Chaque projet a son dossier avec un `README.md`, un `main.py` et au moins un test.
+Each project has its own folder with a `README.md`, a `main.py` and at least one test.
 
-## Lancer un projet
+## Run a project
 
 ```bash
-cd 01-debutant/<projet>
+cd 01-debutant/<project>
 python3 main.py
 python3 -m pytest
 ```
 
-## Commencer un nouveau projet
+## Start a new project
 
 ```bash
-cp -r _modele 01-debutant/<nom-du-projet>
+cp -r _modele 01-debutant/<project-name>
 ```

@@ -1,3 +1,3 @@
-# 01-debutant
+# Beginner
 
-Les projets de ce niveau vont ici, un dossier par projet.
+Beginner projects, one folder per project.
