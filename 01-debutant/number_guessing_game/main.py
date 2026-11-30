@@ -25,6 +25,7 @@ def main() -> None:
 
     if attempt == 0:
         print("Better luck next time")
+        print("The computer chose", computer_chosen_number)
 
 def get_number_from_user(low, high) -> int:
     while True:
@@ -38,21 +39,12 @@ def get_number_from_user(low, high) -> int:
             print("Please choose a number!")
 
 def analyse_number(number_to_analyse, computer_chosen_number) -> str:
-    result = ""
     if number_to_analyse > computer_chosen_number:
-        result = "Too High"
+        return "Too High"
     elif number_to_analyse < computer_chosen_number:
-        result = "Too Low"
+        return "Too Low"
     else:
-        result = "Wow, good guess!"
-
-    return result
-
-
-
-
-
-
+        return "Wow, good guess!"
 
 
 if __name__ == "__main__":
