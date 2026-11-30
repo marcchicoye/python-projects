@@ -15,10 +15,10 @@ Status: ✅ done · 🚧 in progress · ⏳ to do
 ## Layout
 
 ```
-01-beginner/       beginner projects
+01-beginner/      beginner projects
 02-intermediate/  intermediate projects
-03-advanced/         advanced projects
-_template/           template to copy for each new project
+03-advanced/      advanced projects
+_template/        template to copy for each new project
 ```
 
 Each project has its own folder with a `README.md`, a `main.py` and at least one test.
