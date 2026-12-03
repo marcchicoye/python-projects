@@ -1,49 +1,64 @@
 """Project name: one sentence on what the program does."""
 import random
+import words as words
+
+def mask_unguessed_char(word, guessed_characters):
+    word_to_display = []
+    for c in word:
+        if c in guessed_characters:
+            word_to_display.append(c)
+        else:
+            word_to_display.append('-')
+    return " ".join(word_to_display)
+
+def analyze_word(character, word, guessed_characters, wrong_guesses):
+    is_char_in_word = True
+    if character in word:
+        if character not in guessed_characters:
+            guessed_characters += character
+    else:
+        wrong_guesses.add(character)
+        is_char_in_word = False
+
+    return wrong_guesses, guessed_characters, is_char_in_word
+
 
 def main() -> None:
-    words = [
-        'rainbow', 'computer', 'science',
-        'programming', 'python', 'mathematics',
-        'player', 'condition', 'reverse',
-        'water', 'board', 'geeks'
-    ]
-    word = random.choice(words)
+
+    word = random.choice(words.words)
+    attempts = 12
+    guesses = ""
+    wrong_guesses = set()
 
     name = input("What is your name? ")
     print("Good Luck ! ", name)
 
-    print("Guess the characters")
+    print("\nGuess the characters")
 
-    for i in range(len(word)):
-        print("_", end="")
-    print()
+    while attempts > 0:
+        print(mask_unguessed_char(word, guesses))
 
-    attemps = 12
-    guesses = ""
-
-    while attemps > 0:
         character = input("Guess a character: ")
-        guesses += character
 
-        if character in word:
-            for c in word:
-                if c in guesses:
-                    print(c, end="")
-                else:
-                    print("_", end="")
-            print()
-        else:
+        while len(character) != 1:
+            character = input("Please type only one character: ")
+
+        character = character.lower()
+
+        wrong_guesses, guesses, is_char_in_word = analyze_word(character, word, guesses, wrong_guesses)
+
+        if not is_char_in_word:
             print("Wrong")
-            attemps -= 1
+            attempts -= 1
 
-        if len(guesses) == len(word):
+
+        print(f"You have {attempts} more guesses")
+
+        if len(guesses) == len(set(word)):
             break
 
-    if attemps > 0:
-        print("You win")
-    else:
-        print("You lose")
+    ending_message = "You win" if attempts > 0 else "You lose"
+    print(ending_message)
 
     print(f"The word is: {word}")
 
