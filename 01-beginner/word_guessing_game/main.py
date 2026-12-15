@@ -2,9 +2,9 @@
 import random
 import words as words
 
-def mask_unguessed_char(word, guessed_characters):
+def mask_unguessed_char(word_to_guess, guessed_characters):
     word_to_display = []
-    for c in word:
+    for c in word_to_guess:
         if c in guessed_characters:
             word_to_display.append(c)
         else:
