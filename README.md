@@ -9,6 +9,7 @@ Project ideas come from [GeeksforGeeks' list of Python projects](https://www.gee
 | # | Project | Level | Status  | What I learned |
 |---|---|---|:-------:|----------------|
 | 1 | [Number Guessing Game](01-beginner/number_guessing_game) | Beginner |    ✅    | str, string    |
+| 2 | [Character Grid Decoder](01-beginner/character-grid-decoder) | Beginner |   🚧    | requests, BeautifulSoup, sorting with a key |
 
 Status: ✅ done · 🚧 in progress · ⏳ to do
 
