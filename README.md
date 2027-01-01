@@ -10,6 +10,7 @@ Project ideas come from [GeeksforGeeks' list of Python projects](https://www.gee
 |---|---|---|:-------:|----------------|
 | 1 | [Number Guessing Game](01-beginner/number_guessing_game) | Beginner |    ✅    | str, string    |
 | 2 | [Character Grid Decoder](01-beginner/character-grid-decoder) | Beginner |   🚧    | requests, BeautifulSoup, sorting with a key |
+| 3 | [Word Guessing Game](01-beginner/word_guessing_game) | Beginner |    ✅    | set, join, splitting code into testable functions |
 
 Status: ✅ done · 🚧 in progress · ⏳ to do
 
